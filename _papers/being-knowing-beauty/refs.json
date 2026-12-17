@@ -1,0 +1,1654 @@
+[
+ {
+  "id": "adolph2012do",
+  "type": "article-journal",
+  "title": "How do you learn to walk? Thousands of steps and dozens of falls per day",
+  "author": [
+   {
+    "given": "Karen E.",
+    "family": "Adolph"
+   },
+   {
+    "given": "Whitney G.",
+    "family": "Cole"
+   },
+   {
+    "given": "Meghana",
+    "family": "Komati"
+   },
+   {
+    "given": "Jessie S.",
+    "family": "Garciaguirre"
+   },
+   {
+    "given": "Daryaneh",
+    "family": "Badaly"
+   },
+   {
+    "given": "Jesse M.",
+    "family": "Lingeman"
+   },
+   {
+    "given": "Gladys L. Y.",
+    "family": "Chan"
+   },
+   {
+    "given": "Rachel B.",
+    "family": "Sotsky"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "Psychological Science",
+  "volume": "23",
+  "issue": "11",
+  "page": "1387-1394",
+  "publisher": "SAGE Publications",
+  "DOI": "10.1177/0956797612446346"
+ },
+ {
+  "id": "anselme2023exploratory",
+  "type": "article-journal",
+  "title": "Exploratory search: Information matters more than primary reward",
+  "author": [
+   {
+    "family": "Anselme",
+    "given": "Patrick"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Animal Behavior and Cognition",
+  "volume": "10",
+  "issue": "4",
+  "page": "366-383",
+  "DOI": "10.26451/abc.10.04.05.2023"
+ },
+ {
+  "id": "bergson2022time",
+  "type": "book",
+  "title": "Time and free will: An essay on the immediate data of consciousness",
+  "author": [
+   {
+    "family": "Bergson",
+    "given": "Henri"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "publisher": "Forgotten Books"
+ },
+ {
+  "id": "berlyne1970novelty",
+  "type": "article-journal",
+  "title": "Novelty, complexity, and hedonic value",
+  "author": [
+   {
+    "given": "D. E.",
+    "family": "Berlyne"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "container-title": "Perception & Psychophysics",
+  "volume": "8",
+  "issue": "5",
+  "page": "279-286",
+  "publisher": "Springer Science and Business Media LLC",
+  "DOI": "10.3758/bf03212593"
+ },
+ {
+  "id": "blanco2017positive",
+  "type": "article-journal",
+  "title": "Positive and negative implications of the causal illusion",
+  "author": [
+   {
+    "given": "Fernando",
+    "family": "Blanco"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "container-title": "Consciousness and Cognition",
+  "volume": "50",
+  "page": "56-68",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.concog.2016.08.012"
+ },
+ {
+  "id": "bramley2023local",
+  "type": "article-journal",
+  "title": "Local search and the evolution of world models",
+  "author": [
+   {
+    "given": "Neil R.",
+    "family": "Bramley"
+   },
+   {
+    "given": "Bonan",
+    "family": "Zhao"
+   },
+   {
+    "given": "Tadeg",
+    "family": "Quillien"
+   },
+   {
+    "given": "Christopher G.",
+    "family": "Lucas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Topics in Cognitive Science",
+  "publisher": "Wiley",
+  "DOI": "10.1111/tops.12703"
+ },
+ {
+  "id": "catania1975freedom",
+  "type": "article-journal",
+  "title": "Freedom and knowledge: An experimental analysis of preference in pigeons",
+  "author": [
+   {
+    "given": "A. Charles",
+    "family": "Catania"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1975
+    ]
+   ]
+  },
+  "container-title": "Journal of the Experimental Analysis of Behavior",
+  "volume": "24",
+  "issue": "1",
+  "page": "89-106",
+  "publisher": "Wiley",
+  "DOI": "10.1901/jeab.1975.24-89"
+ },
+ {
+  "id": "catania1980preference",
+  "type": "article-journal",
+  "title": "Preference for free choice over forced choice in pigeons",
+  "author": [
+   {
+    "given": "A. Charles",
+    "family": "Catania"
+   },
+   {
+    "given": "Terje",
+    "family": "Sagvolden"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "container-title": "Journal of the Experimental Analysis of Behavior",
+  "volume": "34",
+  "issue": "1",
+  "page": "77-86",
+  "publisher": "Wiley",
+  "DOI": "10.1901/jeab.1980.34-77"
+ },
+ {
+  "id": "cogliatidezza2024cognition",
+  "type": "article",
+  "title": "When cognition overshadows affect, maladaptive information-seeking arises",
+  "author": [
+   {
+    "given": "Irene",
+    "family": "Cogliati Dezza"
+   },
+   {
+    "given": "Gaia",
+    "family": "Molinaro"
+   },
+   {
+    "given": "Tom",
+    "family": "Verguts"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "PsyArXiv",
+  "DOI": "10.31234/osf.io/2yu9e"
+ },
+ {
+  "id": "england2013statistical",
+  "type": "article-journal",
+  "title": "Statistical physics of self-replication",
+  "author": [
+   {
+    "given": "Jeremy L.",
+    "family": "England"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "The Journal of Chemical Physics",
+  "volume": "139",
+  "issue": "12",
+  "number": "121923",
+  "publisher": "AIP Publishing",
+  "DOI": "10.1063/1.4818538"
+ },
+ {
+  "id": "fleming2024metacognition",
+  "type": "article-journal",
+  "title": "Metacognition and confidence: A review and synthesis",
+  "author": [
+   {
+    "given": "Stephen M.",
+    "family": "Fleming"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Annual Review of Psychology",
+  "volume": "75",
+  "issue": "1",
+  "page": "241-268",
+  "publisher": "Annual Reviews",
+  "DOI": "10.1146/annurev-psych-022423-032425"
+ },
+ {
+  "id": "friston2007free",
+  "type": "article-journal",
+  "title": "Free-energy and the brain",
+  "author": [
+   {
+    "given": "Karl J.",
+    "family": "Friston"
+   },
+   {
+    "given": "Klaas E.",
+    "family": "Stephan"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2007
+    ]
+   ]
+  },
+  "container-title": "Synthese",
+  "volume": "159",
+  "issue": "3",
+  "page": "417-458",
+  "publisher": "Springer Science and Business Media LLC",
+  "DOI": "10.1007/s11229-007-9237-y"
+ },
+ {
+  "id": "friston2021sophisticated",
+  "type": "article-journal",
+  "title": "Sophisticated inference",
+  "author": [
+   {
+    "given": "Karl J.",
+    "family": "Friston"
+   },
+   {
+    "given": "Lancelot",
+    "family": "Da Costa"
+   },
+   {
+    "given": "Danijar",
+    "family": "Hafner"
+   },
+   {
+    "given": "Casper",
+    "family": "Hesp"
+   },
+   {
+    "given": "Thomas",
+    "family": "Parr"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Neural Computation",
+  "volume": "33",
+  "issue": "3",
+  "page": "713–763",
+  "publisher": "MIT Press",
+  "DOI": "10.1162/neco_a_01351"
+ },
+ {
+  "id": "gopnik2024empowerment",
+  "type": "manuscript",
+  "title": "Empowerment as causal learning, causal learning as empowerment: A bridge between Bayesian causal hypothesis testing and reinforcement learning",
+  "author": [
+   {
+    "family": "Gopnik",
+    "given": "Alison"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "publisher": "PhilSci-Archive",
+  "URL": "https://philsci-archive.pitt.edu/23268/"
+ },
+ {
+  "id": "han2021impact",
+  "type": "article-journal",
+  "title": "The impact of errors in infant development: Falling like a baby",
+  "author": [
+   {
+    "given": "Danyang",
+    "family": "Han"
+   },
+   {
+    "given": "Karen E.",
+    "family": "Adolph"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Developmental Science",
+  "volume": "24",
+  "issue": "5",
+  "number": "e13069",
+  "publisher": "Wiley",
+  "DOI": "10.1111/desc.13069"
+ },
+ {
+  "id": "haraway1988situated",
+  "type": "article-journal",
+  "title": "Situated knowledges: The science question in feminism and the privilege of partial perspective",
+  "author": [
+   {
+    "given": "Donna",
+    "family": "Haraway"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "container-title": "Feminist Studies",
+  "volume": "14",
+  "issue": "3",
+  "publisher": "JSTOR",
+  "DOI": "10.2307/3178066",
+  "page": "575-599"
+ },
+ {
+  "id": "hebb1949organization",
+  "type": "book",
+  "author": [
+   {
+    "family": "Hebb",
+    "given": "Donald O."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1949
+    ]
+   ]
+  },
+  "title": "The organization of behavior",
+  "publisher": "John Wiley"
+ },
+ {
+  "id": "hunt1981experiential",
+  "type": "chapter",
+  "title": "Experiential roots of intention, initiative, and trust",
+  "author": [
+   {
+    "given": "J. McVicker",
+    "family": "Hunt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1981
+    ]
+   ]
+  },
+  "container-title": "Advances in intrinsic motivation and aesthetics",
+  "page": "169-202",
+  "publisher": "Springer US",
+  "DOI": "10.1007/978-1-4613-3195-7_8",
+  "editor": [
+   {
+    "family": "Day",
+    "given": "H. I."
+   }
+  ]
+ },
+ {
+  "id": "jaynes1990probability",
+  "type": "chapter",
+  "title": "Probability theory as logic",
+  "author": [
+   {
+    "given": "E. T.",
+    "family": "Jaynes"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1990
+    ]
+   ]
+  },
+  "container-title": "Maximum entropy and Bayesian methods",
+  "page": "1-16",
+  "publisher": "Springer Netherlands",
+  "DOI": "10.1007/978-94-009-0683-9_1",
+  "editor": [
+   {
+    "family": "Fougère",
+    "given": "P. F."
+   }
+  ]
+ },
+ {
+  "id": "jeffery2019statistical",
+  "type": "article-journal",
+  "title": "On the statistical mechanics of life: Schrödinger revisited",
+  "author": [
+   {
+    "given": "Kate J.",
+    "family": "Jeffery"
+   },
+   {
+    "given": "Robert",
+    "family": "Pollack"
+   },
+   {
+    "given": "Carlo",
+    "family": "Rovelli"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Entropy",
+  "volume": "21",
+  "issue": "12",
+  "publisher": "MDPI AG",
+  "DOI": "10.3390/e21121211",
+  "number": "1211"
+ },
+ {
+  "id": "jeffery2020transitions",
+  "type": "article-journal",
+  "title": "Transitions in brain evolution: Space, time and entropy",
+  "author": [
+   {
+    "given": "Kate J.",
+    "family": "Jeffery"
+   },
+   {
+    "given": "Carlo",
+    "family": "Rovelli"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Trends in Neurosciences",
+  "volume": "43",
+  "issue": "7",
+  "page": "467-474",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.tins.2020.04.008"
+ },
+ {
+  "id": "juechems2019value",
+  "type": "article-journal",
+  "title": "Where does value come from?",
+  "author": [
+   {
+    "given": "Keno",
+    "family": "Juechems"
+   },
+   {
+    "given": "Christopher",
+    "family": "Summerfield"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "container-title": "Trends in Cognitive Sciences",
+  "volume": "23",
+  "issue": "10",
+  "page": "836-850",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.tics.2019.07.012"
+ },
+ {
+  "id": "keramati2011reinforcement",
+  "type": "paper-conference",
+  "title": "A reinforcement learning theory for homeostatic regulation",
+  "author": [
+   {
+    "family": "Keramati",
+    "given": "Mehdi"
+   },
+   {
+    "family": "Gutkin",
+    "given": "Boris S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Advances in Neural Information Processing Systems",
+  "volume": "24",
+  "page": "82-90"
+ },
+ {
+  "id": "kidd2012goldilocks",
+  "type": "article-journal",
+  "title": "The Goldilocks effect: Human infants allocate attention to visual sequences that are neither too simple nor too complex",
+  "author": [
+   {
+    "given": "Celeste",
+    "family": "Kidd"
+   },
+   {
+    "given": "Steven T.",
+    "family": "Piantadosi"
+   },
+   {
+    "given": "Richard N.",
+    "family": "Aslin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "container-title": "PLoS ONE",
+  "volume": "7",
+  "issue": "5",
+  "publisher": "Public Library of Science (PLoS)",
+  "DOI": "10.1371/journal.pone.0036399",
+  "number": "e36399"
+ },
+ {
+  "id": "kidd2014goldilocks",
+  "type": "article-journal",
+  "title": "The Goldilocks effect in infant auditory attention",
+  "author": [
+   {
+    "given": "Celeste",
+    "family": "Kidd",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "University of Rochester"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steven T",
+    "family": "Piantadosi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Rochester"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard N",
+    "family": "Aslin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Rochester"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Child Development",
+  "volume": "85",
+  "issue": "5",
+  "page": "1795-1804",
+  "publisher": "Oxford University Press (OUP)",
+  "DOI": "10.1111/cdev.12263"
+ },
+ {
+  "id": "kiefer2020psychophysical",
+  "type": "article-journal",
+  "title": "Psychophysical identity and free energy",
+  "author": [
+   {
+    "given": "Alex B.",
+    "family": "Kiefer"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Journal of The Royal Society Interface",
+  "volume": "17",
+  "issue": "169",
+  "publisher": "The Royal Society",
+  "DOI": "10.1098/rsif.2020.0370",
+  "number": "20200370"
+ },
+ {
+  "id": "kiefer2025intrinsic",
+  "type": "article-journal",
+  "title": "Intrinsic motivation as constrained entropy maximization",
+  "author": [
+   {
+    "given": "Alex B.",
+    "family": "Kiefer"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "container-title": "Entropy",
+  "volume": "27",
+  "issue": "4",
+  "publisher": "MDPI AG",
+  "DOI": "10.3390/e27040372",
+  "number": "372"
+ },
+ {
+  "id": "kiefer2025predictive",
+  "type": "article",
+  "title": "A predictive architecture for the attitudes",
+  "author": [
+   {
+    "given": "Alex B.",
+    "family": "Kiefer"
+   },
+   {
+    "given": "Jakob",
+    "family": "Hohwy"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "publisher": "OSF Preprints",
+  "DOI": "10.31219/osf.io/4n27k_v1"
+ },
+ {
+  "id": "klyubin2005empowerment",
+  "type": "paper-conference",
+  "title": "Empowerment: A universal agent-centric measure of control",
+  "author": [
+   {
+    "given": "A.S.",
+    "family": "Klyubin"
+   },
+   {
+    "given": "D.",
+    "family": "Polani"
+   },
+   {
+    "given": "C.L.",
+    "family": "Nehaniv"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2005
+    ]
+   ]
+  },
+  "container-title": "2005 IEEE Congress on Evolutionary Computation",
+  "volume": "1",
+  "page": "128-135",
+  "publisher": "IEEE",
+  "DOI": "10.1109/cec.2005.1554676"
+ },
+ {
+  "id": "laukkonen2020dark",
+  "type": "article-journal",
+  "title": "The dark side of Eureka: Artificially induced Aha moments make facts feel true",
+  "author": [
+   {
+    "given": "Ruben E.",
+    "family": "Laukkonen"
+   },
+   {
+    "given": "Benjamin T.",
+    "family": "Kaveladze"
+   },
+   {
+    "given": "Jason M.",
+    "family": "Tangen"
+   },
+   {
+    "given": "Jonathan W.",
+    "family": "Schooler"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "container-title": "Cognition",
+  "volume": "196",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.cognition.2019.104122",
+  "number": "104122"
+ },
+ {
+  "id": "matheson2008larger",
+  "type": "article-journal",
+  "title": "Larger, enriched cages are associated with ‘optimistic’ response biases in captive European starlings (Sturnus vulgaris)",
+  "author": [
+   {
+    "given": "Stephanie M.",
+    "family": "Matheson"
+   },
+   {
+    "given": "Lucy",
+    "family": "Asher"
+   },
+   {
+    "given": "Melissa",
+    "family": "Bateson"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "container-title": "Applied Animal Behaviour Science",
+  "volume": "109",
+  "issue": "2-4",
+  "page": "374-383",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.applanim.2007.03.007"
+ },
+ {
+  "id": "metcalfe2021curiosity",
+  "type": "article-journal",
+  "title": "Curiosity and the desire for agency: Wait, wait … don’t tell me!",
+  "author": [
+   {
+    "given": "Janet",
+    "family": "Metcalfe"
+   },
+   {
+    "given": "Treva",
+    "family": "Kennedy-Pyers"
+   },
+   {
+    "given": "Matti",
+    "family": "Vuorre"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Cognitive Research: Principles and Implications",
+  "volume": "6",
+  "issue": "1",
+  "number": "69",
+  "publisher": "Springer Science and Business Media LLC",
+  "DOI": "10.1186/s41235-021-00330-0"
+ },
+ {
+  "id": "nagel1989view",
+  "type": "book",
+  "title": "The view from nowhere",
+  "author": [
+   {
+    "family": "Nagel",
+    "given": "Thomas"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  },
+  "publisher": "Oxford University Press"
+ },
+ {
+  "id": "navarro2018aversion",
+  "type": "article-journal",
+  "title": "Aversion to option loss in a restless bandit task",
+  "author": [
+   {
+    "given": "Danielle J.",
+    "family": "Navarro"
+   },
+   {
+    "given": "Peter",
+    "family": "Tran"
+   },
+   {
+    "given": "Nicole",
+    "family": "Baz"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "container-title": "Computational Brain & Behavior",
+  "volume": "1",
+  "issue": "2",
+  "page": "151–164",
+  "publisher": "Springer Science and Business Media LLC",
+  "DOI": "10.1007/s42113-018-0010-8"
+ },
+ {
+  "id": "parr2022active",
+  "type": "book",
+  "author": [
+   {
+    "family": "Parr",
+    "given": "Thomas"
+   },
+   {
+    "family": "Pezzulo",
+    "given": "Giovanni"
+   },
+   {
+    "family": "Friston",
+    "given": "Karl J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "title": "Active inference: The free energy principle in mind, brain, and behavior",
+  "publisher": "MIT Press"
+ },
+ {
+  "id": "piantadosi2014rich",
+  "type": "article-journal",
+  "title": "Rich analysis and rational models: Inferring individual behavior from infant looking data",
+  "author": [
+   {
+    "given": "Steven T.",
+    "family": "Piantadosi"
+   },
+   {
+    "given": "Celeste",
+    "family": "Kidd"
+   },
+   {
+    "given": "Richard",
+    "family": "Aslin"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Developmental Science",
+  "volume": "17",
+  "issue": "3",
+  "page": "321-337",
+  "publisher": "Wiley",
+  "DOI": "10.1111/desc.12083"
+ },
+ {
+  "id": "prigogine2017order",
+  "type": "book",
+  "title": "Order out of chaos: Man’s new dialogue with nature",
+  "author": [
+   {
+    "family": "Prigogine",
+    "given": "Ilya"
+   },
+   {
+    "family": "Stengers",
+    "given": "Isabelle"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "publisher": "Verso Books"
+ },
+ {
+  "id": "ramstead2023bayesian",
+  "type": "article-journal",
+  "title": "On Bayesian mechanics: A physics of and by beliefs",
+  "author": [
+   {
+    "given": "Maxwell J. D.",
+    "family": "Ramstead"
+   },
+   {
+    "given": "Dalton A. R.",
+    "family": "Sakthivadivel"
+   },
+   {
+    "given": "Conor",
+    "family": "Heins"
+   },
+   {
+    "given": "Magnus",
+    "family": "Koudahl"
+   },
+   {
+    "given": "Beren",
+    "family": "Millidge"
+   },
+   {
+    "given": "Lancelot",
+    "family": "Da Costa"
+   },
+   {
+    "given": "Brennan",
+    "family": "Klein"
+   },
+   {
+    "given": "Karl J.",
+    "family": "Friston"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Interface Focus",
+  "volume": "13",
+  "issue": "3",
+  "number": "20220029",
+  "publisher": "The Royal Society",
+  "DOI": "10.1098/rsfs.2022.0029"
+ },
+ {
+  "id": "rens2023evidence",
+  "type": "article-journal",
+  "title": "Evidence for entropy maximisation in human free choice behaviour",
+  "author": [
+   {
+    "given": "Natalie",
+    "family": "Rens"
+   },
+   {
+    "given": "Gian Luca",
+    "family": "Lancia"
+   },
+   {
+    "given": "Mattia",
+    "family": "Eluchans"
+   },
+   {
+    "given": "Philipp",
+    "family": "Schwartenbeck"
+   },
+   {
+    "given": "Ross",
+    "family": "Cunnington"
+   },
+   {
+    "given": "Giovanni",
+    "family": "Pezzulo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "container-title": "Cognition",
+  "volume": "232",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.cognition.2022.105328",
+  "number": "105328"
+ },
+ {
+  "id": "roveecollier1979economics",
+  "type": "article-journal",
+  "title": "The economics of infancy: A review of conjugate reinforcement",
+  "author": [
+   {
+    "given": "Carolyn Kent",
+    "family": "Rovee-Collier"
+   },
+   {
+    "given": "Marcy J.",
+    "family": "Gekoski"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  },
+  "container-title": "Advances in Child Development and Behavior",
+  "page": "195-255",
+  "DOI": "10.1016/s0065-2407(08)60348-1",
+  "volume": "13"
+ },
+ {
+  "id": "salge2014changing",
+  "type": "article",
+  "title": "Changing the environment based on empowerment as intrinsic motivation",
+  "author": [
+   {
+    "family": "Salge",
+    "given": "Christoph"
+   },
+   {
+    "family": "Glackin",
+    "given": "Cornelius"
+   },
+   {
+    "family": "Polani",
+    "given": "Daniel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "publisher": "arXiv",
+  "DOI": "10.48550/ARXIV.1406.1767"
+ },
+ {
+  "id": "salge2014empowerment",
+  "type": "chapter",
+  "title": "Empowerment—An introduction",
+  "author": [
+   {
+    "given": "Christoph",
+    "family": "Salge"
+   },
+   {
+    "given": "Cornelius",
+    "family": "Glackin"
+   },
+   {
+    "given": "Daniel",
+    "family": "Polani"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "container-title": "Guided self-organization: Inception",
+  "page": "67-114",
+  "publisher": "Springer Berlin Heidelberg",
+  "DOI": "10.1007/978-3-642-53734-9_4",
+  "editor": [
+   {
+    "family": "Prokopenko",
+    "given": "Mikhail"
+   }
+  ]
+ },
+ {
+  "id": "sharot2011optimism",
+  "type": "article-journal",
+  "title": "The optimism bias",
+  "author": [
+   {
+    "given": "Tali",
+    "family": "Sharot"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "container-title": "Current Biology",
+  "volume": "21",
+  "issue": "23",
+  "page": "R941-R945",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.cub.2011.10.030"
+ },
+ {
+  "id": "shaviro2012without",
+  "type": "book",
+  "author": [
+   {
+    "family": "Shaviro",
+    "given": "Steven"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "title": "Without criteria: Kant, Whitehead, Deleuze, and aesthetics",
+  "publisher": "MIT Press"
+ },
+ {
+  "id": "slamecka1978generation",
+  "type": "article-journal",
+  "title": "The generation effect: Delineation of a phenomenon",
+  "author": [
+   {
+    "given": "Norman J.",
+    "family": "Slamecka"
+   },
+   {
+    "given": "Peter",
+    "family": "Graf"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1978
+    ]
+   ]
+  },
+  "container-title": "Journal of Experimental Psychology: Human Learning and Memory",
+  "volume": "4",
+  "issue": "6",
+  "page": "592-604",
+  "publisher": "American Psychological Association (APA)",
+  "DOI": "10.1037/0278-7393.4.6.592"
+ },
+ {
+  "id": "topolinski2010gaining",
+  "type": "article-journal",
+  "title": "Gaining insight into the “Aha” experience",
+  "author": [
+   {
+    "given": "Sascha",
+    "family": "Topolinski"
+   },
+   {
+    "given": "Rolf",
+    "family": "Reber"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "container-title": "Current Directions in Psychological Science",
+  "volume": "19",
+  "issue": "6",
+  "page": "402-405",
+  "publisher": "SAGE Publications",
+  "DOI": "10.1177/0963721410388803"
+ },
+ {
+  "id": "ueltzhoffer2020thermodynamics",
+  "type": "article",
+  "title": "On the thermodynamics of prediction under dissipative adaptation",
+  "author": [
+   {
+    "family": "Ueltzhöffer",
+    "given": "Kai"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "publisher": "arXiv",
+  "DOI": "10.48550/ARXIV.2009.04006"
+ },
+ {
+  "id": "vandecruys2021visual",
+  "type": "article-journal",
+  "title": "Visual affects: Linking curiosity, Aha-Erlebnis, and memory through information gain",
+  "author": [
+   {
+    "given": "Sander",
+    "family": "Van de Cruys"
+   },
+   {
+    "given": "Claudia",
+    "family": "Damiano"
+   },
+   {
+    "given": "Yannick",
+    "family": "Boddez"
+   },
+   {
+    "given": "Magdalena",
+    "family": "Król"
+   },
+   {
+    "given": "Lore",
+    "family": "Goetschalckx"
+   },
+   {
+    "given": "Johan",
+    "family": "Wagemans"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "container-title": "Cognition",
+  "volume": "212",
+  "publisher": "Elsevier BV",
+  "DOI": "10.1016/j.cognition.2021.104698",
+  "number": "104698"
+ },
+ {
+  "id": "vandecruys2024order",
+  "type": "article-journal",
+  "title": "Order and change in art: Towards an active inference account of aesthetic experience",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-4831-7800",
+    "authenticated-orcid": true,
+    "given": "Sander",
+    "family": "Van de Cruys",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Antwerp Social Laboratory, University of Antwerp, 2000 Antwerp, Belgium"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2517-7158",
+    "authenticated-orcid": true,
+    "given": "Jacopo",
+    "family": "Frascaroli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Psychology, University of Turin, 10124 Torino, Italy"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7984-8909",
+    "authenticated-orcid": true,
+    "given": "Karl",
+    "family": "Friston",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Wellcome Centre for Human Neuroimaging, University College London, London WC1N 3BG, UK"
+     },
+     {
+      "name": "VERSES AI Research Lab, Los Angeles, 900016, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+  "volume": "379",
+  "issue": "1895",
+  "publisher": "The Royal Society",
+  "DOI": "10.1098/rstb.2022.0411",
+  "number": "20220411"
+ },
+ {
+  "id": "vygotsky1962thought",
+  "type": "chapter",
+  "title": "Thought and word",
+  "container-title": "Thought and language",
+  "author": [
+   {
+    "family": "Vygotsky",
+    "given": "Lev S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1962
+    ]
+   ]
+  },
+  "publisher": "MIT Press"
+ },
+ {
+  "id": "welke2025tracing",
+  "type": "article",
+  "title": "Tracing the epistemic arc: Distinct physiological signatures for curiosity, insight, understanding and liking when viewing visual art",
+  "author": [
+   {
+    "given": "Dominik",
+    "family": "Welke"
+   },
+   {
+    "given": "Edward A.",
+    "family": "Vessel"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "publisher": "bioRxiv",
+  "DOI": "10.1101/2025.05.15.654230"
+ },
+ {
+  "id": "whitehead1967adventures",
+  "type": "book",
+  "title": "Adventures of ideas",
+  "author": [
+   {
+    "family": "Whitehead",
+    "given": "Alfred North"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1967
+    ]
+   ]
+  },
+  "publisher": "Free Press"
+ },
+ {
+  "id": "wissnergross2013causal",
+  "type": "article-journal",
+  "title": "Causal entropic forces",
+  "author": [
+   {
+    "given": "A. D.",
+    "family": "Wissner-Gross"
+   },
+   {
+    "given": "C. E.",
+    "family": "Freer"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "container-title": "Physical Review Letters",
+  "volume": "110",
+  "issue": "16",
+  "number": "168702",
+  "publisher": "American Physical Society (APS)",
+  "DOI": "10.1103/physrevlett.110.168702"
+ },
+ {
+  "id": "yiu2026empowerment",
+  "type": "article-journal",
+  "title": "Empowerment gain and causal model construction: Children and adults are sensitive to controllability and variability in their causal interventions",
+  "author": [
+   {
+    "given": "Eunice",
+    "family": "Yiu"
+   },
+   {
+    "given": "Kelsey",
+    "family": "Allen"
+   },
+   {
+    "given": "Shiry",
+    "family": "Ginosar"
+   },
+   {
+    "given": "Alison",
+    "family": "Gopnik"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "container-title": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+  "volume": "384",
+  "issue": "2320",
+  "number": "20250003",
+  "publisher": "The Royal Society",
+  "DOI": "10.1098/rsta.2025.0003"
+ },
+ {
+  "id": "yu2023solving",
+  "type": "article-journal",
+  "title": "Solving problems with an Aha! increases risk preference",
+  "author": [
+   {
+    "given": "Yuhua",
+    "family": "Yu"
+   },
+   {
+    "given": "Carola",
+    "family": "Salvi"
+   },
+   {
+    "given": "Maxi",
+    "family": "Becker"
+   },
+   {
+    "given": "Mark",
+    "family": "Beeman"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "container-title": "Thinking & Reasoning",
+  "volume": "30",
+  "issue": "3",
+  "page": "509-530",
+  "publisher": "Informa UK Limited",
+  "DOI": "10.1080/13546783.2023.2259552"
+ }
+]

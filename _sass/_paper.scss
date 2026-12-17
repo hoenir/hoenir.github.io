@@ -253,6 +253,16 @@ a.paper-button-primary:visited {
             figcaption { margin-right: 120px; }
         }
     }
+
+    /* Small illustrations: ![..](..){width="40%"} in paper.md, centred under the text column */
+    figure img[style*="width"] {
+        margin: 0 auto;
+        border: none;
+    }
+    figure:has(img[style*="width"]) {
+        margin-right: 0;
+        figcaption { margin-right: 0; text-align: center; }
+    }
 }
 
 /* Boxes (worked examples etc.): ::: {.box #box-1} in paper.md */
