@@ -20,10 +20,9 @@ publisher: Cambridge University Press
 year: 2027
 image:
   feature: papers/being-knowing-beauty/hero.webp
-  alt: "Silhouette of a person in a hood standing before a large bonfire, sparks rising into the night"
-  position: "50% 70%"
-  credit: Adam Wilson
-  creditlink: https://unsplash.com/photos/person-standing-in-front-of-fire-wCKzi8nDkw8
+  alt: "Aerial view of a glowing orange lava river flowing between dark volcanic rock"
+  credit: Carles Rabada
+  creditlink: https://unsplash.com/photos/a-close-up-of-an-orange-and-black-substance-vCikCpQOYaY
   source: Unsplash
 note: "This chapter has been submitted for publication in Jacopo Frascaroli, Diana Omigie & Filippo Contesi (Eds.), *The Arts and the Drive for Knowledge*. Cambridge University Press. This version may differ from the published one. December 13, 2026"
 category: [publications, work, journal]
