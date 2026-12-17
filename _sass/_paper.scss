@@ -258,6 +258,9 @@ a.paper-button-primary:visited {
     figure img[style*="width"] {
         margin: 0 auto;
         border: none;
+        @media only screen and (max-width: $breakpoint-1-max-width) {
+            width: 75% !important;  // the inline % is too small on phones
+        }
     }
     figure:has(img[style*="width"]) {
         margin-right: 0;
